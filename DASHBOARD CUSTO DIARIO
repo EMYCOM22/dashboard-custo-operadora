@@ -1,0 +1,9 @@
+E:
+cd "E:\TAREFAS IMPORTANTES\dashboard-custo-operadora"
+git init
+git config user.email "seu-email@exemplo.com"
+git config user.name "Seu Nome"
+git add .
+git commit -m "Primeira versao do dashboard"
+git remote add origin https://github.com/EMYCOM22/dashboard-custo-operadora.git
+git push -u origin main
